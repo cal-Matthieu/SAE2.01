@@ -1,0 +1,22 @@
+info:
+  name: token Alex
+  type: http
+  seq: 1
+
+http:
+  method: GET
+  url: "{{base_url}}/auth/token?login=Alex&password=Alex"
+  params:
+    - name: login
+      value: Alex
+      type: query
+    - name: password
+      value: Alex
+      type: query
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

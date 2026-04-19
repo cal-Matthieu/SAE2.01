@@ -1,0 +1,21 @@
+info:
+  name: json_invalide
+  type: http
+  seq: 3
+
+http:
+  method: put
+  url: http://localhost:8080/context_ecodrop/deposit/1
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: frehjkgfrehyjk
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,25 @@
+info:
+  name: pas_ID
+  type: http
+  seq: 1
+
+http:
+  method: put
+  url: http://localhost:8080/context_ecodrop/deposit/
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "userid": 1,
+        "poids": 4.2
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

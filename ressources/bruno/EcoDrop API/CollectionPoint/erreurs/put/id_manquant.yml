@@ -1,0 +1,25 @@
+info:
+  name: id_manquant
+  type: http
+  seq: 1
+
+http:
+  method: put
+  url: http://localhost:8080/context_ecodrop/points
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "adresse": "12 rue de la Paix",
+        "capaciteMax": 100
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

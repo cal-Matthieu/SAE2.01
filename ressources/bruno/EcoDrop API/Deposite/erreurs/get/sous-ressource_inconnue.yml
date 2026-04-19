@@ -1,0 +1,15 @@
+info:
+  name: sous-ressource_inconnue
+  type: http
+  seq: 2
+
+http:
+  method: get
+  url: http://localhost:8080/context_ecodrop/deposit/1/extra
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

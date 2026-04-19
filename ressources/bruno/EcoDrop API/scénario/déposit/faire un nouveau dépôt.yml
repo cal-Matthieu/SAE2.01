@@ -1,0 +1,29 @@
+info:
+  name: faire un nouveau dépôt
+  type: http
+  seq: 3
+
+http:
+  method: POST
+  url: "{{base_url}}/deposit"
+  headers:
+    - name: Authorization
+      value: Basic {{token_matthieu}}
+  body:
+    type: json
+    data: |-
+      {
+        "userid": 1,
+        "pointid": 2,
+        "wastetypeid": 1,
+        "adresse": "12 rue de Paris",
+        "nameDechet": "Plastique",
+        "poids": 4.2
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

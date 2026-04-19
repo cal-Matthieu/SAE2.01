@@ -1,0 +1,18 @@
+info:
+  name: vider_point
+  type: http
+  seq: 8
+
+http:
+  method: delete
+  url: http://localhost:8080/context_ecodrop/points/1/clear
+  auth:
+    type: basic
+    username: ALEX
+    password: ALEX
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

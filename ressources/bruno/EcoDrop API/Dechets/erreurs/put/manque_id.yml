@@ -1,0 +1,28 @@
+info:
+  name: manque_id
+  type: http
+  seq: 1
+
+http:
+  method: put
+  url: http://localhost:8080/context_ecodrop/dechets
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "nom": "Carton",
+        "pointsPerKilo": 10
+      }
+  auth:
+    type: basic
+    username: ALEX
+    password: ALEX
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

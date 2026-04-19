@@ -1,0 +1,24 @@
+info:
+  name: non_implementé
+  type: http
+  seq: 1
+
+http:
+  method: post
+  url: http://localhost:8080/context_ecodrop/users/
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "login": "ALEX"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

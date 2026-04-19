@@ -1,0 +1,27 @@
+# ========================
+# IDE & Éditeurs
+# ========================
+*.iml
+.idea/
+*.swp
+*~
+.vscode/
+
+# ========================
+# Compilation Java
+# ========================
+WEB-INF/classes/
+*.class
+
+# ========================
+# Configuration sensible
+# ========================
+ressources/config.prop
+ressources/config_home.prop
+ressources/cmd.txt
+
+# ========================
+# OS
+# ========================
+.DS_Store
+Thumbs.db

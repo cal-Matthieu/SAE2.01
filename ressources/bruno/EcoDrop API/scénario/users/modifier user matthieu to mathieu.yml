@@ -1,0 +1,28 @@
+info:
+  name: modifier user matthieu to mathieu
+  type: http
+  seq: 2
+
+http:
+  method: PATCH
+  url: "{{base_url}}/users/2"
+  headers:
+    - name: Authorization
+      value: Basic {{token_alex}}
+  params:
+    - name: ""
+      value: ""
+      type: query
+  body:
+    type: json
+    data: |-
+      {
+        "login": "Mathieu"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

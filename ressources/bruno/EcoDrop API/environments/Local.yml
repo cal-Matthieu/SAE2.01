@@ -1,0 +1,8 @@
+name: Local
+variables:
+  - name: base_url
+    value: http://localhost:8080/context_ecodrop
+  - name: token_alex
+    value: VOTRE_TOKEN_ICI
+  - name: token_matthieu
+    value: VOTRE_TOKEN_ICI

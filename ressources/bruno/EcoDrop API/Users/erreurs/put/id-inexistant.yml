@@ -1,0 +1,27 @@
+info:
+  name: id-inexistant
+  type: http
+  seq: 2
+
+http:
+  method: put
+  url: http://localhost:8080/context_ecodrop/users/9999
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "id": 9999,
+        "login": "GHOST",
+        "password": "GHOST",
+        "role": "user"
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

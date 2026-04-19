@@ -1,0 +1,27 @@
+info:
+  name: modif_adresse
+  type: http
+  seq: 4
+
+http:
+  method: patch
+  url: http://localhost:8080/context_ecodrop/deposit/1
+  headers:
+    - name: content-type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "adresse": "patch-adresse"
+      }
+  auth:
+    type: basic
+    username: ALEX
+    password: ALEX
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

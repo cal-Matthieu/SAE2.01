@@ -1,0 +1,32 @@
+info:
+  name: nouveau_deposit
+  type: http
+  seq: 1
+
+http:
+  method: post
+  url: http://localhost:8080/context_ecodrop/deposit/
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "userid": 1,
+        "pointid": 2,
+        "wastetypeid": 1,
+        "adresse": "12 rue de Paris",
+        "nameDechet": "Plastique",
+        "poids": 4.2
+      }
+  auth:
+    type: basic
+    username: ALEX
+    password: ALEX
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

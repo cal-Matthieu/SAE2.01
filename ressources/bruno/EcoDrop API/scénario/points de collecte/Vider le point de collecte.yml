@@ -1,0 +1,17 @@
+info:
+  name: Vider le point de collecte
+  type: http
+  seq: 5
+
+http:
+  method: DELETE
+  url: "{{base_url}}/points/1/clear"
+  headers:
+    - name: Authorization
+      value: Basic {{token_alex}}
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

@@ -1,0 +1,20 @@
+info:
+  name: supprimer le déchet sans être admin
+  type: http
+  seq: 4
+
+http:
+  method: DELETE
+  url: "{{base_url}}/dechets/4"
+  headers:
+    - name: Authorization
+      value: Basic {{token_matthieu}}
+  body:
+    type: json
+    data: ""
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

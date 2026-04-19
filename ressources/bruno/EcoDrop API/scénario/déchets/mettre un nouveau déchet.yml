@@ -1,0 +1,26 @@
+info:
+  name: mettre un nouveau déchet
+  type: http
+  seq: 2
+
+http:
+  method: POST
+  url: "{{base_url}}/dechets/"
+  headers:
+    - name: Authorization
+      value: Basic {{token_matthieu}}
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "nom": "verre",
+        "pointsPerKilo": 4
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

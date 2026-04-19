@@ -1,0 +1,30 @@
+info:
+  name: ajout
+  type: http
+  seq: 3
+
+http:
+  method: post
+  url: http://localhost:8080/context_ecodrop/dechets
+  headers:
+    - name: Content-Type
+      value: application/json
+    - name: ""
+      value: ""
+  body:
+    type: json
+    data: |-
+      {
+        "nom": "Carton",
+        "pointsPerKilo": 10
+      }
+  auth:
+    type: basic
+    username: ALEX
+    password: ALEX
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

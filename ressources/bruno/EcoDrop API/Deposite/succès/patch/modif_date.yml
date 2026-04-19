@@ -1,0 +1,27 @@
+info:
+  name: modif_date
+  type: http
+  seq: 6
+
+http:
+  method: patch
+  url: http://localhost:8080/context_ecodrop/deposit/1
+  headers:
+    - name: content-type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "datedepot": "2026-01-01"
+      }
+  auth:
+    type: basic
+    username: ALEX
+    password: ALEX
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

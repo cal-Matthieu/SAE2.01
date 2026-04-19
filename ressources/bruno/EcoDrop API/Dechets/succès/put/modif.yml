@@ -1,0 +1,28 @@
+info:
+  name: modif
+  type: http
+  seq: 4
+
+http:
+  method: put
+  url: http://localhost:8080/context_ecodrop/dechets/1
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "nom": "Carton modifié",
+        "pointsPerKilo": 20
+      }
+  auth:
+    type: basic
+    username: ALEX
+    password: ALEX
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

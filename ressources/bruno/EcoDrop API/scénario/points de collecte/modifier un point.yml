@@ -1,0 +1,23 @@
+info:
+  name: modifier un point
+  type: http
+  seq: 4
+
+http:
+  method: PATCH
+  url: "{{base_url}}/points/2"
+  headers:
+    - name: Authorization
+      value: Basic {{token_alex}}
+  body:
+    type: json
+    data: |-
+      {
+        "capaciteMax": 600
+      }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

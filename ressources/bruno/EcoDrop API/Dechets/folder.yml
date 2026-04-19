@@ -1,0 +1,7 @@
+info:
+  name: Dechets
+  type: folder
+  seq: 1
+
+request:
+  auth: inherit

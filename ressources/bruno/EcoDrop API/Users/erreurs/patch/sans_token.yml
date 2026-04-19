@@ -1,0 +1,25 @@
+info:
+  name: sans_token
+  type: http
+  seq: 1
+
+http:
+  method: patch
+  url: http://localhost:8080/context_ecodrop/users/1
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "login": "ALEX_NEW"
+      }
+  auth:
+    type: basic
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

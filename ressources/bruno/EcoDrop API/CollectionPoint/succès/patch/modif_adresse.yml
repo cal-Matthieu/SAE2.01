@@ -1,0 +1,27 @@
+info:
+  name: modif_adresse
+  type: http
+  seq: 5
+
+http:
+  method: patch
+  url: http://localhost:8080/context_ecodrop/points/1
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "adresse": "5 avenue Victor Hugo"
+      }
+  auth:
+    type: basic
+    username: ALEX
+    password: ALEX
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

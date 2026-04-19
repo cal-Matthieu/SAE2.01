@@ -1,0 +1,15 @@
+info:
+  name: tout
+  type: http
+  seq: 3
+
+http:
+  method: get
+  url: http://localhost:8080/context_ecodrop/deposit/
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

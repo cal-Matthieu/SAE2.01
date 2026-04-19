@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>Login 2</title>
+</head>
+<style>
+   div {
+     background-color: rgb(16, 122, 122);
+     padding: 10px;
+     display: flex;
+     flex-direction: column;
+     margin: 0 auto;
+     width: 50%;
+     border-radius: 20px;
+   }
+
+   div > form {
+     display: flex;
+     flex-direction: column;
+     color: white;
+   }
+</style>
+<body>
+<h1 style="text-align: center"><i>Bienvenue</i>, veuillez vous login</h1>
+<div>
+   <form action="auth/token">
+      <div>
+         <label for="login">Login :</label>
+         <input type="text" name="login" id="login" placeholder="Alex..." />
+      </div>
+      <div>
+         <label for="password">Mot de passe : </label>
+         <input type="text" name="password" id="password" placeholder="XXXXXX" />
+      </div>
+      <button type="submit">Valider</button>
+   </form>
+</div>
+</body>
+</html>

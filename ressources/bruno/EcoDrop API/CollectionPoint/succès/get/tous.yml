@@ -1,0 +1,18 @@
+info:
+  name: tous
+  type: http
+  seq: 2
+
+http:
+  method: get
+  url: http://localhost:8080/context_ecodrop/points
+  auth:
+    type: basic
+    username: ALEX
+    password: ALEX
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

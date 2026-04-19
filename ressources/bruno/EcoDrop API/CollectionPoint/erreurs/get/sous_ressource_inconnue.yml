@@ -1,0 +1,15 @@
+info:
+  name: sous_ressource_inconnue
+  type: http
+  seq: 3
+
+http:
+  method: get
+  url: http://localhost:8080/context_ecodrop/points/1/unknown
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

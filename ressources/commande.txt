@@ -1,0 +1,10 @@
+// dans le classes :
+
+classpath :
+export CLASSPATH=:../../../../lib/*
+
+compilation : 
+javac ../src/*/*.java -d .
+
+execution : 
+java +p dao/[main] 100

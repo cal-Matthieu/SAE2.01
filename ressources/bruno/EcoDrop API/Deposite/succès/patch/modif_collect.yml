@@ -1,0 +1,27 @@
+info:
+  name: modif_collect
+  type: http
+  seq: 7
+
+http:
+  method: patch
+  url: http://localhost:8080/context_ecodrop/deposit/1
+  headers:
+    - name: content-type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "collecte": "true"
+      }
+  auth:
+    type: basic
+    username: ALEX
+    password: ALEX
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

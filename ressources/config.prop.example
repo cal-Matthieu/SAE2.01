@@ -1,0 +1,17 @@
+# ==============================================================
+# Configuration base de données — EcoDrop
+# ==============================================================
+# Copiez ce fichier en "config.prop" et remplissez vos valeurs.
+#
+#   cp config.prop.example config.prop
+#
+# ==============================================================
+
+driver=org.postgresql.Driver
+url=jdbc:postgresql://localhost:5432/ecodrop
+login=VOTRE_LOGIN
+password=VOTRE_MOT_DE_PASSE
+
+# Autres paramètres
+timeout=600
+debug=false

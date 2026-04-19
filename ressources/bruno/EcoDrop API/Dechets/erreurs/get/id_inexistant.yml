@@ -1,0 +1,15 @@
+info:
+  name: id_inexistant
+  type: http
+  seq: 2
+
+http:
+  method: get
+  url: http://localhost:8080/context_ecodrop/dechets/99999
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

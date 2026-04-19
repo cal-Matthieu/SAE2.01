@@ -1,0 +1,30 @@
+info:
+  name: add
+  type: http
+  seq: 1
+
+http:
+  method: put
+  url: http://localhost:8080/context_ecodrop/users/1
+  headers:
+    - name: content-type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {
+        "id": 1,
+        "login": "ALEX2",
+        "password": "ALEX2",
+        "role": "admin"
+      }
+  auth:
+    type: basic
+    username: ""
+    password: ""
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5

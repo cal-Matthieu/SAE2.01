@@ -1,0 +1,23 @@
+info:
+  name: json_mal_écrit
+  type: http
+  seq: 4
+
+http:
+  method: put
+  url: http://localhost:8080/context_ecodrop/points/1
+  headers:
+    - name: Content-Type
+      value: application/json
+  body:
+    type: json
+    data: |-
+      {adresse: pas valide
+      }
+  auth: inherit
+
+settings:
+  encodeUrl: false
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5
